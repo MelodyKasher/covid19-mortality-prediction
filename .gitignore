@@ -1,0 +1,13 @@
+# Data: downloaded from Kaggle, not redistributed here
+data/
+*.csv
+*.zip
+# Credentials
+kaggle.json
+.env
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+.DS_Store
